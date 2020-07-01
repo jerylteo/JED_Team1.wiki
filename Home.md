@@ -7,7 +7,7 @@ Welcome to the JED_Team1 wiki!
 
 ## Requirements Specifications  
 1. Customer Registration   
-2.1 Shopping Page   
-2.2. Shopping Cart   
-3.1. Checkout Summary   
-3.2. Purchase Confirmation  
+2. Shopping Page   
+3. Shopping Cart   
+4. Checkout Summary   
+5. Purchase Confirmation  
